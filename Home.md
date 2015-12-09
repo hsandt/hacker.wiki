@@ -2,4 +2,4 @@ This wiki will play the role of Design and Technical Documentation for the game 
 
 # Table of contents
 
-[Concept](../Concept)
+[Concept](Concept)
