@@ -12,3 +12,5 @@ To leave the game, just close the window. For now, the game is short enough so t
 
 * Background: hub screen with all the computer screens, but the whole layer is darkened.
 * Game title: title of the game, above the START button
+
+![Start screen](https://drive.google.com/open?id=0B0XMEiZjJ0njQUZkSGFpczZkUnM)
