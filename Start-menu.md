@@ -1,9 +1,14 @@
-The game starts with a very minimalistic start menu, with the following options:
+The game starts with a very minimalistic start menu, with a START option to click to start the game.
 
-L’écran de départ est un menu avec les options suivantes : (noms a changer)
-ENTER (si pas de sauvegarde) : commencer une nouvelle partie
-RESUME (si sauvegarde présente) : continuer la partie précédente (données browser)
-KILL : effacer la sauvegarde browser, avec confirmation (remplace aussi RESUME par ENTER)
+# Interactive items
 
-Pour un jeu browser il n’y a pas besoin de menu quitter, on ferme la fenêtre. Durant le jeu, la sauvegarde est automatique donc l’utilsateur peut également quitter en fermant la fenêtre (voir Système de sauvegarde).
-Le menu est présenté comme une page web, avec SIGN IN → RUN
+* START button: click to start the game from the beginning
+* FULL SCREEN icon: click to toggle full screen. Alternative: F11 to toggle fullscreen or ESC to leave fullscreen
+* CREDITS: click to show the name of the dev team and the logo of the school in which the game was developed
+
+To leave the game, just close the window. For now, the game is short enough so that no save system is needed.
+
+# Aesthetic elements
+
+* Background: hub screen with all the computer screens, but the whole layer is darkened.
+* Game title: title of the game, above the START button
