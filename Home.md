@@ -1,5 +1,11 @@
-This wiki will play the role of Design and Technical Documentation for the game codenamed "Hacker's R". It will also contain a "How to install / play" section for the players of this anticipation browser game.
+This wiki contains general information on the hacker game, a "How to install" section and a "How to play" section.
+
+# Game presentation
+
+This game is a ...
 
 # Table of contents
 
 [Concept](Concept)
+[How to install](How to install)
+[How to play](How to play)
